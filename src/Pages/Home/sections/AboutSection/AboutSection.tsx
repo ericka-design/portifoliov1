@@ -84,19 +84,19 @@ const AboutSection: React.FC = () => {
         </Grid>
         <Box pb={1}>
           <Typography>
-            Sou desenvolvedora Front-End com experiência em JavaScript,
-            TypeScript, React e Next.js, criando aplicações modernas e
-            performáticas. Trabalho com HTML, CSS, Tailwind CSS e Styled
-            Components para construir interfaces responsivas e consistentes,
-            seguindo boas práticas de Design Systems. Tenho experiência com
-            Redux e RxJS para gerenciamento de estado em aplicações complexas, e
-            integro REST APIs usando Node.js e Express.js quando necessário.
-            Gosto de garantir qualidade no código com testes unitários e e2e
-            utilizando Jest e ferramentas de automação. Domino Git, Webpack e
-            metodologias ágeis (Scrum, Kanban), e já trabalhei com CI/CD,
-            pipelines no Azure DevOps, garantindo entregas seguras e
-            contínuas. Minha atuação combina desenvolvimento front-end moderno
-            com práticas sólidas de teste, versionamento e deploy automatizado.
+            I’m a Front-End Developer with experience in JavaScript, TypeScript,
+            React, and Next.js, building modern and high-performance
+            applications. I work with HTML, CSS, Tailwind CSS, and Styled
+            Components to create responsive, consistent user interfaces,
+            following best practices in Design Systems. I have experience with
+            Redux and RxJS for managing state in complex applications, and I
+            integrate REST APIs using Node.js and Express.js when needed. I'm
+            committed to code quality, writing unit and end-to-end tests with
+            Jest and automation tools. I'm proficient in Git, Webpack, and agile
+            methodologies (Scrum, Kanban), and I’ve worked with CI/CD pipelines
+            in Azure DevOps to ensure safe and continuous delivery. My work
+            blends modern front-end development with strong practices in
+            testing, version control, and automated deployment.
           </Typography>
         </Box>
         <hr />

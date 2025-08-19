@@ -14,7 +14,7 @@ const ProjectsSection: React.FC = () => {
             title: "Avanade - Front-end Developer",
             subtitle: "Atual",
             srcImg: "/src/assets/images/project-trello.png",
-            description: "Atuo como desenvolvedora Front-End na XP, focada na entrada de clientes e fluxos de login. Trabalho com React, TypeScript e Auth0 para autenticação e autorização, garantindo integrações seguras e confiáveis. Implemento interfaces responsivas, consumo APIs e colaboro em pipelines CI/CD para entregas contínuas.",
+            description: "I work as a Front-End Developer at XP, focusing on client onboarding and login flows. I use React, TypeScript, and Auth0 for authentication and authorization, ensuring secure and reliable integrations. I implement responsive interfaces, consume APIs, and collaborate on CI/CD pipelines for continuous delivery.",
             technologies: "Technologies: JavaScript, HTML, CSS, Typescript, React, Auth0, REST APIs, Git, Azure DevOps, CI/CD",
             websiteURL: "https://trello.com/",
             codeURL: "https://github.com/",
